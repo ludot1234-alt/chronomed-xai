@@ -1,0 +1,24 @@
+# Secrets & environment variables
+.env
+*.env
+!.env.example
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated outputs & binaries
+chronomed_xai/outputs/
+chronomed_xai/lib/
+chronomed_xai/test_inline.html
+*.pkl
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

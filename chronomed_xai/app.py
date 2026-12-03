@@ -624,3 +624,21 @@ else:
 # -----------------------------------------------------------------------------
 # 8. Research Safety Notice & Limitations
 # -----------------------------------------------------------------------------
+st.divider()
+st.subheader("8. Research Safety Notice & Limitations")
+
+st.warning(
+    "⚠️ **Research Prototype Only:** This system uses synthetic EHR-style clinical data "
+    "for academic and research demonstration. It does **not** provide medical diagnoses, "
+    "prescribe medication dosages, or replace qualified clinical judgment and applicable clinical guidelines."
+)
+
+with st.container(border=True):
+    st.markdown(
+        """
+        - **Synthetic Dataset Scope:** Patient timelines, labs, diagnoses, and outcomes are derived from synthetic records and may not reflect real-world clinical distributions or complete medical histories.
+        - **Associative Similarity (Not Causal):** Hybrid similarity and sequence scores reflect pattern resemblance in historical records only; matched cases do not establish causal equivalence or treatment efficacy.
+        - **LLM Grounding & Verification:** Generated summaries (via Google Gemini or local Ollama) are constrained to retrieved evidence and should always be audited against the **Complete Audit RAG Evidence Prompt** and source timeline before interpretation.
+        """
+    )
+
